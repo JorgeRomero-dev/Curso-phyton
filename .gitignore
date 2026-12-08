@@ -1,0 +1,4 @@
+# Archivos que Git debe ignorar
+__pycache__/
+*.pyc
+.venv/
