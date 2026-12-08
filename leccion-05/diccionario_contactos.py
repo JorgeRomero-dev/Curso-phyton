@@ -38,7 +38,7 @@ while True:
             agenda[nuevo]= tel
         elif opcion == "2":
             print("Saliendo....")
-            break         # sale del while
+            continue        # sale del while
         elif opcion == "3":
             break             # sale del programa
         else:
